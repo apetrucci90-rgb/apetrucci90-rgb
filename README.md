@@ -10,7 +10,7 @@ Now I apply that same discipline to building offline-first, verifiable software 
 
 ## Shipped Production Work
 
-### [KitchenMetrics](https://github.com/apetrucci90-rgb/kitchenmetrics-public) — Food Science, Costing &amp; HACCP Suite (`v1.9.8`)
+### [KitchenMetrics](https://github.com/apetrucci90-rgb/kitchenmetrics-public) — Food Science, Costing &amp; HACCP Suite (`v2.2.0`)
 
 Offline-first suite for professional kitchens, live on [**Google Play**](https://play.google.com/store/apps/details?id=com.kitchenmetrics.app) (`~4 MB`, native Kotlin WebView) and the [**App Store (iOS)**](https://apps.apple.com/app/id6802054330) (`~7 MB`, Capacitor wrapper sharing the exact same engine core).
 
